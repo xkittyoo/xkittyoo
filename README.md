@@ -29,7 +29,7 @@
 <div align="center">
   <sub>kittyo</sub><br>
   <sub><sub>c+h or int - im a dry talker / person.</sub></sub><br>
-<sub><strong>she :3</strong></sub>
+<sub><strong>she !</strong></sub>
 <br><br><br>
 <img src="https://komarev.com/ghpvc/?username=diivine&label=club%20mbrs&color=ffc0cb&style=flat" alt="Club Members" />
 <br><br>
@@ -40,7 +40,7 @@
   <img src="https://64.media.tumblr.com/d546beea3ceb7a5eac6c0307d30f6b23/aa0dfac9d4c713b8-1a/s250x400/1ea543303fd800132a3f0978a88511bb3db80b7b.pnj" alt="Icon" width="75" />
 
   <br><br>
-  <sub>thankyou <a href="https://github.com">https://github.com</a> for inspiring me</sub>
+  <sub>i love gaalee sm !!!</sub>
   <br><br>
   <sub>
     <a href="https://your-first-link.com">guns.lol</a> 
