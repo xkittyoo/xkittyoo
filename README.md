@@ -43,8 +43,8 @@
   <sub>i love gaalee sm !!!</sub>
   <br><br>
   <sub>
-    <a href="https://your-first-link.com">guns.lol</a> 
-    <a href="https://your-second-link.com">ata</a>
+    <a href="https://guns.lol/kittyoo">guns.lol</a> 
+    <a href="https://diivine.atabook.org">ata</a>
   </sub>
   <br><br>
   <!-- BOTTOM ROW OF SMALL BANNERS / BLINKIES (Sits right between the bottom two squares) -->
