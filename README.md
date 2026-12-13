@@ -27,10 +27,12 @@
 <img align="right" src="https://64.media.tumblr.com/87c5fbaec09f0c665842d9464a467472/235d7e03704d6d5e-c0/s250x400/2ca7d61f223464ff5ed0570d15f9d6d87cf59756.gifv" width="140" />
 
 <div align="center">
-  <sub>Your Name / Alias</sub><br>
-  <sub><sub>Subtitle 1</sub></sub><br>
-  <sub><strong>Subtitle 2</strong></sub>
-  <br><br>
+  <sub>kittyo</sub><br>
+  <sub><sub>c+h or int - im a dry talker / person.</sub></sub><br>
+<sub><strong>she :3</strong></sub>
+<br><br><br>
+<img src="https://komarev.com/ghpvc/?username=diivine&label=club%20mbrs&color=ffc0cb&style=flat" alt="Club Members" />
+<br><br>
   <!-- Bottom Left & Right Squares -->
   <br clear="left" /><br clear="right" />
   <img align="left" src="https://64.media.tumblr.com/36df60db9229a2e6176f8f49978254e0/235d7e03704d6d5e-a8/s250x400/5b62ae0d500b2ffcfa2d784fbf163b5dd9ba8610.pnj" width="140" />
