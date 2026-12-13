@@ -40,7 +40,7 @@
   <img src="https://64.media.tumblr.com/d546beea3ceb7a5eac6c0307d30f6b23/aa0dfac9d4c713b8-1a/s250x400/1ea543303fd800132a3f0978a88511bb3db80b7b.pnj" alt="Icon" width="75" />
 
   <br><br>
-  <sub>i love gaalee sm !!!</sub>
+  <sub>i luv gaalee sm !!!</sub>
   <br><br>
   <sub>
     <a href="https://guns.lol/kittyoo">guns.lol</a> 
